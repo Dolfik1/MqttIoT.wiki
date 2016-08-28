@@ -1,28 +1,29 @@
-# Содержание
+# Contents
 
-* [О приложении](#О-приложении)
-* [Настройка подключения](#Настройка-подключения)
-* [Добавление метрик](#Добавление-метрик)
-* [Автогенерация метрик](#Автогенерация-метрик)
-* [Удаление и сортировка метрик](#Удаление-и-сортировка-метрик)
-* [Настройка графиков](#Настройка-графиков)
-* [Настройка групп](#Настройка-групп)
-* [Разблокировка полной версии приложения](#Разблокировка-полной-версии-приложения)
-* [Обратная связь](#Обратная-связь)
+* [About application](#About-application)
+* [Setup the connection](#Setup-the-connection)
+* [Adding metrics](#Adding-metrics)
+* [Autogenerate metrics](#Autogenerate-metrics)
+* [Deleting and sorting metrics](#Deleting-and-sorting-metrics)
+* [Charts settings](#Charts-settings)
+* [Groups settings](#Groups-settings)
+* [Unlock the full version of the application](#Unlock-the-full-version-of-the-application)
+* [Feedback](#Feedback)
 
-# О приложении
+# About application
 
-Приложение Mqtt Iot предназначено для удобной работы с Mqtt брокером
+Application Mqtt Iot is developed for easy work with a MQTT broker and your IoT devices.
 
-# Настройка подключения
-При первом запуске, приложения, Вам необходимо настроить подключение к вашему Mqtt серверу: 
+# Setup the connection
 
-1. Нажмите кнопку "Меню" в правом верхнем углу экрана.
-2. Выберите пункт "Настройки".
-3. Выберите "Настройки подключения"
-4. Введите данные для подключения.
-5. Нажмите кнопку "Добавить", затем нажмите кнопку "Подключится".
-6. При успешном подключении, должна появится кнопка "Отключиться", если при подключении возникла ошибка, проверьте правильность введённых данных, а так же подключение к интернету и Mqtt серверу.
+When you first start the application, you must configure the connection to your Mqtt server:
+
+1. Press the "Menu" button in the upper right corner of the screen.
+2. Select the "Settings" item.
+3. Select the "Connection Settings"
+4. Enter the connection information.
+5. Click the "Add" button, then press the "Connect" button.
+6. When the connection is successful, you should see "Disconnect" button, if you connect an error occurs, check the entered data, as well as internet connection and Mqtt server.
 
 ![](https://stack.ee/upload/6/f06bac5d6864acd.png)
 ![](https://stack.ee/upload/6/3d00eb474f3ea8b.png)
@@ -30,61 +31,61 @@
 ![](https://stack.ee/upload/6/8976da8a6a8efbb.png)
 ![](https://stack.ee/upload/6/873031fcd9b57a7.png)
 
-# Добавление метрик
-Метрика - это элемент, отображающий и/или изменяющий значение топика. Для добавления метрики, нажмите в правом верхнем углу кнопку "+".
+# Adding metrics
+Metric - this item displaying and/or changing the value of a topic. To add a metric, click in the upper right button "+".
 
-Основные поля:
-* Название - название метрики, будет отображаться в списке всех метрик.
-* Группа - задаёт группу, к которой относится данная метрика (о том, как добавить группу, читайте ниже).
-* Топик - топик на сервере
-* Retained - если данный флаг установлен, то сообщения от этой метрики будут отправляться с флагом Will Retain, этот флаг означает, что сервер будет хранить последнее отправленное значение, и при подписке на этот топик, будет его возвращать.
-* Подписаться на push уведомления - если данный флаг установлен, то при сворачивании приложения вам будут приходить push оповещения о изменениях значений в этом топике.
-* Хранить историю - если данный флаг установлен, то все значения, приходящие в этот топик будут сохраняться в памяти телефона, по этим значениям можно будет просматривать график. (подробнее о графиках читайте ниже)
-* Тип - задаёт тип метрики, на данный момент доступны следующие типы:
+Main fields:
+* Name - the name of the metric, who will be displayed in the list of metrics.
+* Group - specifies the group to which the given metric belongs (how to add a group, see below).
+* Topic - the topic on the server
+* Retained - if this flag is set, the message from this metric will be sent with a flag Will Retain, this flag means that the server will store the last sended value, and when you subscribe to this topic, it will return.
+* Subscribe to push notifications - if the flag is set, then the minimized application, you will receive a push notification about changes in values ​​in this topic.
+* Keep history - if this flag is set, then all the values ​​that come into this topic will be saved in the phone's memory, to these values ​​you can view the chart. (Learn more about charts, see below)
+* Type - specifies the type of metrics. Currently the following types are available::
 
-1) Переключатель
+1) Switch
 
 ![](https://stack.ee/upload/6/521b38086bb770f.png)
 
-Переключатель может принимать два состояния, ВЫКЛ и ВКЛ, подходит для управления реле, светом и т.п.
+The switch can take two states, ON and OFF, suitable for relay control, light, etc.
 
-2) Слайдер
+2) Slider
 
 ![](https://stack.ee/upload/6/6bdf1e22562bfeb.png)
 
-Слайдер позволяет задать значение из диапазона, вы можете указать минимальное, максимальное значения, а так же шаг.
+The slider allows you to set the value of the range, you can specify minimum, maximum values, as well as a step.
 
-3) Значение
+3) Readonly Value
 
 ![](https://stack.ee/upload/6/625edb10967586e.png)
 
-Значение просто выводит любые значения, приходящие из топика, если метрика создана с флагом "Умное значение", то при приходе данных от брокера, данные могут конвертироваться, например, если название топика содержит текст uptime, то предполагается, что он указан в секундах, и автоматически будет конвертирован в формат дни/часы/минуты/секунды.
+Meaning simply displays any values that come from a topic, if the metric is created with a flag of "Smart Value", then with the arrival of data from a broker, the data can be converted, for example, if the topic title contains the text of the uptime, it is assumed that it is specified in seconds, and It will automatically be converted to days/hours/minutes/seconds format.
 
-4) Поле ввода
+4) Input
 
 ![](https://stack.ee/upload/6/344bb8a074f2048.jpg)
 
-Поле ввода позволяет отправить произвольное значение в заданный топик.
+The input field allows you to send an arbitrary value in a given topic.
 
-5) Кнопка
+5) Button
 
 ![](https://stack.ee/upload/6/c7e0916add68d44.jpg)
 
-Кнопка отправляет заданное значение в топик, при клике на неё.
+Button sends preset value in the topic, when you click on it.
 
-6) Индикатор
+6) Indicator
 
 ![](https://stack.ee/upload/6/dae82056c48dbfc.png)
 
-Индикатор подобен переключателю, показывает значение ВЫКЛ и ВКЛ, однако пользователь не может отправить его в топик.
+The indicator is similar to a switch, shows the value of OFF and ON, but you can not send value to the topic, only see..
 
-7) Шкала
+7) Meter/Scale
 
 ![](https://stack.ee/upload/6/78bb66906a2ca5c.png)
 
-Шкала отображает значение из топика на красивой шкале, можно задать минимальное и максимальное значение шкалы, а так же цветовой шаблон.
+The scale displays the value of the topic on a beautiful scale , you can specify minimum and maximum values of the scale , as well as the color template.
 
-# Автогенерация метрик
+# Autogenerate metrics
 
 Для автоматической генерации метрик необходимо зайти в "Настройки", затем выбрать пункт "Настройки подключения" и нажать кнопку "Сгенерировать метрики автоматически".
 Автогенерация работает только для топиков, значения которых хранятся на сервере (для того, чтобы значение хранилось на сервере, Ваше устройство должно посылать данные с флагом Will Retain)
