@@ -103,22 +103,22 @@ To see the chart for a specific metric, you need to edit the metrics, or add new
 
 # Groups settings
 
-Для разделения метрик на логические блоки, существуют группы метрик. Для добавления новой группы метрик, зайдите в "Настройки" и выберите пункт "Настройка групп метрик". На открывшемся экране вы можете редактировать, добавлять и менять порядок групп.
+To dividing metrics on logical blocks, use the groups of metrics. To add a new group of metrics, go to "Settings" and select "Configure groups of metrics." On the screen that opens, you can edit, add, and change the order of groups.
 
-1) Для добавления группы нажмите кнопку "+" в правом верхнем углу.
+1) To add a group, press the "+" button in the upper right corner.
 
-* Название группы - название, которое будет отображаться на главном экране.
-* Код группы - код, который используется для идентификации группы элемента при генерации метрик. (прим. mqtt.example.com/user@example.com/group-code/bmpt, group-code - код группы)
+* Group name - the name that will appear on the main screen.
+* Group code - code that is used to identify the element of the group in generating metrics. (example mqtt.example.com/user@example.com/group-code/bmpt, group-code - is a group code)
 
-2) Для редактирования названия группы, либо удаления группы, нажмите и удерживайте на группе, пока не появится контекстное меню, в котором выберите интересующее вас действие. Название группы так же можно изменить на главном экране, нажмите и удерживайте на названии группы (вкладке) пока не появится окно для редактирования названия.
+2) To edit the name of the group or delete a group, tap and hold on the group until a context menu will showed, select the action "Remove". The group name as well, you can change the home screen, press and hold on the name of the group (tab) until you see the window for editing group name.
 
-# Отображение одновременно нескольких групп на одном экране
+# Showing multiple groups at the same time on one screen,
 
 ![](https://stack.ee/upload/6/c2707c6dccc2daa.png)
 
-Для одновременного отображения нескольких групп на одном экране зайдите в "Настройки", затем выберите пункт "Дополнительные настройки".
-1. Менять количество видимых групп только в горизонтальной ориентации - если значение установлено, то количество видимых групп будет меняться только если приложение находится в горизонтальной ориентации.
-2. Количество видимых групп - задаёт количество видимых групп от 1 до 4.
+For simultaneous display of multiple groups on one screen, go to "Settings", then select "Advanced settings".
+1. To change the number of visible groups only in the horizontal orientation - set checkbox "Amount of visible groups will change only if the application is in landscape orientation" to checked.
+2. The amount of visible groups - sets the amount of visible groups of 1 to 4.
 
 # Unlock the full version of the application
 
