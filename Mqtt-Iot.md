@@ -87,21 +87,21 @@ The scale displays the value of the topic on a beautiful scale , you can specify
 
 # Autogenerate metrics
 
-Для автоматической генерации метрик необходимо зайти в "Настройки", затем выбрать пункт "Настройки подключения" и нажать кнопку "Сгенерировать метрики автоматически".
-Автогенерация работает только для топиков, значения которых хранятся на сервере (для того, чтобы значение хранилось на сервере, Ваше устройство должно посылать данные с флагом Will Retain)
+For automatic generation of metrics need to go to "Settings", then select "Connection Settings" and click "Generate metrics automatically."
+Autogenerate works only for topics, the values of which are stored on the server (so that the value stored on the server, your device should send data with a flag Will Retain)
 
-# Удаление и сортировка метрик
+# Deleting and sorting metrics
 
-Для удаления метрики, нажмите и удерживайте на выбранной метрике до появления диалога с действиями, затем в диалоге выберите пункт "Удалить"
+To delete a metric, click and hold on the specify metric, then in the dialog select "Delete"
 
-Для сортировки метрик, нажмите и удерживайте на любой метрике до появления диалога, затем выберите пункт отсортировать, после этого рядом с метриками появится иконка (три горизонтальные полосы), нажмите на неё и перетаскивайте метрику на нужную позицию. После завершения сортировки, необходимо нажать кнопку "Сохранить" в правом верхнем углу.
+To sort the metrics, click and hold on any metric, then click Sort. The icon (three horizontal lines) will then close with metrics, click on it and drag the metric to the desired position. After sorting is complete, press the "Save" button in the upper right corner.
 
-# Настройка графиков
+# Charts settings
 
-Для того, чтобы увидеть график по определённой метрике, необходимо в редактировании метрики, либо при создании поставить галку в поле "Хранить историю (для графиков)" и затем сохранить метрику, затем нажать и удерживать на метрике, для которой Вы указали хранение истории, и выбрать пункт "Показать график".
+To see the chart for a specific metric, you need to edit the metrics, or add new metric with checked "Keep history (for charts)" checkbox, and then save the metric. Then press and hold on the metric for which you specify the "Keep history", and select "Show graph".
 
 
-# Настройка групп
+# Groups settings
 
 Для разделения метрик на логические блоки, существуют группы метрик. Для добавления новой группы метрик, зайдите в "Настройки" и выберите пункт "Настройка групп метрик". На открывшемся экране вы можете редактировать, добавлять и менять порядок групп.
 
@@ -120,19 +120,21 @@ The scale displays the value of the topic on a beautiful scale , you can specify
 1. Менять количество видимых групп только в горизонтальной ориентации - если значение установлено, то количество видимых групп будет меняться только если приложение находится в горизонтальной ориентации.
 2. Количество видимых групп - задаёт количество видимых групп от 1 до 4.
 
-# Разблокировка полной версии приложения
+# Unlock the full version of the application
 
-Для разблокировки полной версии зайдите в "Настройки" и выберите пункт "Купить полную версию".
+To unlock the full version, go to "Settings" and select "Buy full version".
 
-# Обратная связь
+# Feedback
 
 IRC
 
-Сервер: irc.forestnet.org
+Server: irc.forestnet.org
 
-Порт: 6667
+Port: 6667
 
-Web Client: http://chat.forestnet.org (в поле Channels ввести #mqttiot)
+Channel: #mqttiot
+
+Web Client: http://chat.forestnet.org (to the Channels field enter #mqttiot)
 
 
 
