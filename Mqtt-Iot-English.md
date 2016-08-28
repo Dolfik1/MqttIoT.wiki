@@ -1,14 +1,14 @@
 # Contents
 
-* [About application](#About-application)
-* [Setup the connection](#Setup-the-connection)
-* [Adding metrics](#Adding-metrics)
-* [Autogenerate metrics](#Autogenerate-metrics)
-* [Deleting and sorting metrics](#Deleting-and-sorting-metrics)
-* [Charts settings](#Charts-settings)
-* [Groups settings](#Groups-settings)
-* [Unlock the full version of the application](#Unlock-the-full-version-of-the-application)
-* [Feedback](#Feedback)
+* [About application](#about-application)
+* [Setup the connection](#setup-the-connection)
+* [Adding metrics](#adding-metrics)
+* [Autogenerate metrics](#autogenerate-metrics)
+* [Deleting and sorting metrics](#deleting-and-sorting-metrics)
+* [Charts settings](#charts-settings)
+* [Groups settings](#groups-settings)
+* [Unlock the full version of the application](#unlock-the-full-version-of-the-application)
+* [Feedback](#feedback)
 
 # About application
 
