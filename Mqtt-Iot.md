@@ -125,6 +125,8 @@
 
 # Обратная связь
 
+Slack: https://flymon.slack.com Канал приложения: mqtt-iot_ru
+
 IRC
 
 Сервер: irc.forestnet.org
