@@ -126,6 +126,8 @@ To unlock the full version, go to "Settings" and select "Buy full version".
 
 # Feedback
 
+Slack: https://flymon.slack.com Channel: mqtt-iot_ru
+
 IRC
 
 Server: irc.forestnet.org
